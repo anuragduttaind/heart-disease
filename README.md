@@ -5,6 +5,7 @@ Predict heart disease from patient data with a decision tree and a random forest
 <p align="center">
   <img src="images/feature-importance.png" alt="Top 10 feature importances of the random forest" width="600">
 </p>
+
 ## Overview
 
 The goal is to predict whether a patient has heart disease. The data is the UCI Heart Disease dataset with 920 patients and 16 columns, collected in Cleveland, Hungary, Switzerland and VA Long Beach. The target `num` (0 to 4) is converted to a binary label: 0 means no disease, 1 to 4 means disease (509 disease, 411 no disease). The project compares a single decision tree with a random forest, checks overfitting with different tree depths, and uses cross-validation.
@@ -45,6 +46,7 @@ Limitation: 172 patients (from Switzerland and VA Long Beach) have a cholesterol
 <p align="center">
   <img src="images/decision-tree.png" alt="Decision tree with max depth 3" width="600">
 </p>
+
 ## Project structure
 
 ```
@@ -57,7 +59,6 @@ Limitation: 172 patients (from Switzerland and VA Long Beach) have a cholesterol
 │   └── feature-importance.png
 ├── notebooks/
 │   └── heart-disease-prediction.ipynb
-├── LICENSE
 ├── README.md
 └── requirements.txt
 ```
